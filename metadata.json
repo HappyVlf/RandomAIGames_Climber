@@ -1,0 +1,6 @@
+{
+  "name": "Climber",
+  "description": "Хардкорная псевдо-3д игра про скалолазание с физикой выносливости и кинематикой на базе Verlet, процедурно генерируемыми маршрутами и динамической погодой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
